@@ -21,8 +21,8 @@ const allowedOrigins = [
   'http://localhost:5500',
   'http://localhost:5174',
   'http://localhost:5175',
-  'http://www.movie.florintechdevs.com/',
-  'https://react-movie-project-henna.vercel.app/',
+  'http://www.movie.florintechdevs.com',
+  'https://react-movie-project-henna.vercel.app',
 ];
 
 app.use(cors({ origin: allowedOrigins, credentials: true }));
